@@ -149,8 +149,18 @@
                 opening Reminders still turns the switch off.</p>
         </div>
         <div class="feature-highlight">
-            <strong>⌚ Watch App, Without the Launch Widget</strong>
-            <p>The Smart Stack shortcut is no longer included. Clock in, breaks, and resume stay on the Watch app.</p>
+            <strong>📋 Session Details</strong>
+            <p>While checked in, tap the status line or Break so far. Session Details lists clock-in time, work so far,
+                break so far, break count, category, and workplace. Finished breaks show start, end, and duration. A
+                pause in progress stays open, labeled On Break, and keeps ticking. With no breaks yet, the sheet still
+                shows the rest of the session. Done closes it. The Clock timer stays on the screen underneath.</p>
+        </div>
+        <div class="feature-highlight">
+            <strong>⌚ Clock Status on Apple Watch</strong>
+            <p>Add Clock Status to the Smart Stack or a watch face on watchOS 10 or later. It shows Checked In, Not
+                Checked In, or On Break—no timer—and it does not clock you in or out. Until a status arrives, it shows
+                Not Checked In. Rectangular, circular, corner, and inline layouts. The older shortcut that only opened
+                the Watch app is no longer included. Clock in, breaks, and resume stay on the Watch app.</p>
         </div>
     </div>
 
@@ -797,7 +807,8 @@
                 real-time synchronization between devices. Perfect for quick clock in/out without reaching for your
                 phone.</p>
             <p><strong>New in 1.5.9:</strong> On a break, the hero timer is this pause only. Break so far includes every
-                break in the session. The Watch matches and hides Clock Out until you resume.</p>
+                break in the session. The Watch matches and hides Clock Out until you resume. Tap the status line or
+                Break so far to open Session Details.</p>
             <p><strong>New in 1.5.8:</strong> Delete every workplace and Clock hides the place picker, drops the deleted
                 name from the tracking hint, and does not tag the next Check In with the removed place. The picker
                 returns when you add a workplace again.</p>
@@ -853,7 +864,9 @@
                 5. Clock out when your session is complete—work duration excludes all break time</p>
             <p><strong>New in 1.5.9:</strong> On a break, the big timer is this pause only (Current break). Break so far
                 is every break in the session, including this one. After you resume, Break so far stays under the work
-                timer when the session already has break time.</p>
+                timer when the session already has break time. Tap the status line or Break so far to open Session
+                Details: clock-in time, work so far, break so far, break count, category, and workplace. Finished breaks
+                show start, end, and duration. A pause in progress stays open and keeps ticking. Done closes the sheet.</p>
             <p><strong>New in 1.5.0:</strong> Breaks end only when you tap "Resume Work." There are no preset break
                 durations or automatic break-end alerts. Your earnings are based on work time, not total session
                 length.</p>
@@ -1246,7 +1259,8 @@
                 • Edit Record and Edit Category keep Save available; Delete shows a trash icon<br>
                 • Workplace lists close on selection, with no Cancel button<br>
                 • Reminders stay on when you leave and return to the app<br>
-                • Apple Watch Smart Stack launch widget removed</p>
+                • Session Details for the live session and its breaks<br>
+                • Apple Watch Clock Status in the Smart Stack and on the watch face; the old launch widget is gone</p>
             <p><strong>Version 1.5.8 Improvements:</strong><br>
                 • Clock stays in sync when you delete all workplaces: picker hides, tracking hint clears, next Check In
                 is untagged<br>
@@ -1368,8 +1382,9 @@
             <p><strong>Features:</strong> Real-time duration display, connection status indicator, automatic
                 synchronization, and error handling with user-friendly messages.</p>
             <p><strong>New in 1.5.9:</strong> On a break, the Watch shows this pause only and hides Clock Out until you
-                resume. The Smart Stack launch widget is no longer included—clock in, breaks, and resume stay on the
-                Watch app.</p>
+                resume. Clock Status in the Smart Stack and on the watch face shows Checked In, Not Checked In, or On
+                Break. It does not show a timer and does not clock you in or out. The older shortcut that only opened
+                the Watch app is no longer included.</p>
             <p><strong>New in 1.5.6:</strong> The Watch app icon is refreshed. Workplaces are managed and selected on
                 iPhone only; the Watch app does not include workplace UI.</p>
             <p><strong>New in 1.5.2:</strong> Add CluckOut to your Apple Watch Smart Stack for quick access. Tap the
@@ -1381,11 +1396,23 @@
         </div>
 
         <div class="faq-item">
-            <h3>How do I add CluckOut to the Apple Watch Smart Stack?</h3>
-            <p><strong>Removed in 1.5.9:</strong> The Smart Stack shortcut is no longer included. Open the CluckOut app
-                on your Apple Watch to clock in, take a break, or resume.</p>
-            <p>Versions 1.5.2 through 1.5.8 included a rectangular or circular Smart Stack widget that opened the Watch
-                app. It did not show live status or timers and required watchOS 10 or later.</p>
+            <h3>How do I add Clock Status to my Apple Watch?</h3>
+            <p><strong>New in 1.5.9:</strong> Clock Status shows Checked In, Not Checked In, or On Break. It does not
+                show a timer, and it does not clock you in or out. Until a status arrives from your iPhone, it shows
+                Not Checked In. Requires watchOS 10 or later.</p>
+            <p><strong>Smart Stack</strong><br>
+                1. On your Apple Watch, open the Smart Stack (turn the Digital Crown up from the watch face)<br>
+                2. Scroll to the bottom and tap Edit Widgets (or long-press a widget and choose Edit Widgets)<br>
+                3. Tap the + button and select CluckOut<br>
+                4. Choose Clock Status in a rectangular or circular layout<br>
+                5. Tap Done</p>
+            <p><strong>Watch face</strong><br>
+                1. Touch and hold the watch face, then tap Edit<br>
+                2. Swipe to the complications and tap a slot<br>
+                3. Select CluckOut → Clock Status<br>
+                4. Corner and inline layouts are available here, along with rectangular and circular</p>
+            <p>Versions 1.5.2 through 1.5.8 included a different Smart Stack widget that only opened the Watch app. That
+                launch shortcut is no longer included. Clock in, take a break, and resume from the CluckOut Watch app.</p>
         </div>
 
         <div class="faq-item">
@@ -1405,8 +1432,8 @@
         <div class="faq-item">
             <h3>What Apple Watch models are supported?</h3>
             <p>The CluckOut Watch app requires Apple Watch running watchOS 8.0 or later (restored in 1.5.4). The watch
-                app requires a paired iPhone with the CluckOut app installed. The Smart Stack launch widget from 1.5.2
-                was removed in 1.5.9.</p>
+                app requires a paired iPhone with the CluckOut app installed. Clock Status, for the Smart Stack and
+                watch face, requires watchOS 10.0 or later.</p>
         </div>
 
         <div class="faq-item">
